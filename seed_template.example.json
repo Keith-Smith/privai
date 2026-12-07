@@ -1,0 +1,42 @@
+[
+  {
+    "key": "Legal Name",
+    "value": "Jane Elena Doe",
+    "searchable": true
+  },
+  {
+    "key": "Historical Username",
+    "value": "janedoe_dev",
+    "searchable": true
+  },
+  {
+    "key": "Gaming Handle",
+    "value": "PixelNomad",
+    "searchable": true
+  },
+  {
+    "key": "Primary Email",
+    "value": "jane.doe@example.com",
+    "searchable": true
+  },
+  {
+    "key": "Cell Phone Number",
+    "value": "5550192834",
+    "searchable": true
+  },
+  {
+    "key": "Current Address",
+    "value": "742 Evergreen Terrace Springfield, Illinois",
+    "searchable": true
+  },
+  {
+    "key": "Employer",
+    "value": "Example Regional Health System",
+    "searchable": true
+  },
+  {
+    "key": "Social Security Number",
+    "value": "000-00-0000",
+    "searchable": false
+  }
+]
